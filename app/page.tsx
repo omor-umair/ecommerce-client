@@ -19,8 +19,8 @@ export interface ProductItemType {
   createdAt: string;
 }
 
-// ডাটাবেস বা API ফেচিং সিমুলেশন
-export async function getProducts(): Promise<ProductItemType[]> {
+// ডাটাবেস বা API ফেচিং সিমুলেশন (page.tsx থেকে export করা হয়নি)
+async function getProducts(): Promise<ProductItemType[]> {
   // await new Promise((resolve) => setTimeout(resolve, 3200));
   return products as ProductItemType[];
 }
