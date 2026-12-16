@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "title": "100 Percent Apple Juice - 64 fl oz Bottle",
+    "image": "/product/100 Percent Apple Juice - 64 fl oz Bottle.avif",
+    "category": "beverages",
+    "rating": 4.2,
+    "price": 25.99,
+    "oldPrice": 38.10,
+    "stock": 45,
+    "isPopular": true,
+    "createdAt": "2026-10-12T09:30:00.000Z"
+  },
+  {
+    "id": 2,
+    "title": "Rising Crust Frozen Supreme Pizza",
+    "image": "/product/Rising Crust Frozen Supreme Pizza2.jpg",
+    "category": "frozen-foods",
+    "rating": 3,
+    "price": 25.99,
+    "oldPrice": 38.10,
+    "stock": 18,
+    "isPopular": false,
+    "createdAt": "2026-10-14T11:15:00.000Z"
+  },
+  {
+    "id": 3,
+    "title": "Simple Orange Pulp Free Juice Bottle",
+    "image": "/product/Simple Orange Pulp Free Juice Bottle.png",
+    "category": "beverages",
+    "rating": 5,
+    "price": 25.99,
+    "oldPrice": 38.10,
+    "stock": 60,
+    "isPopular": true,
+    "createdAt": "2026-10-15T08:00:00.000Z"
+  },
+  {
+    "id": 4,
+    "title": "Artisan Thin Crust Pepperoni Pizza",
+    "image": "/product/pexels-farhad.jpg",
+    "category": "frozen-foods",
+    "rating": 4,
+    "price": 25.99,
+    "oldPrice": 38.10,
+    "stock": 22,
+    "isPopular": false,
+    "createdAt": "2026-10-18T14:20:00.000Z"
+  },
+  {
+    "id": 5,
+    "title": "Lay's Classic Potato Chips Family Size",
+    "image": "/product/Lay-s-Potato-Chip.avif",
+    "category": "biscuits-snacks",
+    "rating": 5,
+    "price": 25.99,
+    "oldPrice": 38.10,
+    "stock": 85,
+    "isPopular": true,
+    "createdAt": "2026-10-20T16:45:00.000Z"
+  },
+  {
+    "id": 6,
+    "title": "Angel Soft Mega Rolls Toilet Tissue - 9 Pack",
+    "image": "/product/Angel Soft Mega Rolls Toilet Tissue.png",
+    "category": "breads-bakery",
+    "rating": 4,
+    "price": 25.99,
+    "oldPrice": 38.10,
+    "stock": 30,
+    "isPopular": false,
+    "createdAt": "2026-10-22T10:10:00.000Z"
+  },
+  {
+    "id": 7,
+    "title": "Fresh Organic Sourdough Bakery Loaf",
+    "image": "/product/pexels-anyasez2.jpg",
+    "category": "breads-bakery",
+    "rating": 5,
+    "price": 12.50,
+    "oldPrice": 15.00,
+    "stock": 15,
+    "isPopular": true,
+    "createdAt": "2026-10-25T07:50:00.000Z"
+  },
+  {
+    "id": 8,
+    "title": "Farm Fresh Large Brown Eggs - 12 Count",
+    "image": "/product/12-eggs.jpg",
+    "category": "breakfast-dairy",
+    "rating": 5,
+    "price": 8.99,
+    "oldPrice": 11.50,
+    "stock": 50,
+    "isPopular": true,
+    "createdAt": "2026-10-28T12:00:00.000Z"
+  },
+  {
+    "id": 9,
+    "title": "Atlantic Salmon Fillet Fresh Cut",
+    "image": "/product/Atlantic Salmon Fillet Fresh Cut.jpg",
+    "category": "meats-seafood",
+    "rating": 4,
+    "price": 19.99,
+    "oldPrice": 24.99,
+    "stock": 12,
+    "isPopular": false,
+    "createdAt": "2026-11-01T09:15:00.000Z"
+  },
+  {
+    "id": 10,
+    "title": "Organic Hass Avocados Bag - 4 Count",
+    "image": "/product/Fresh-Organic-Bagged-Avocados-3-4-Count2.jpg",
+    "category": "fruits-vegetables",
+    "rating": 5,
+    "price": 9.49,
+    "oldPrice": 12.00,
+    "stock": 40,
+    "isPopular": true,
+    "createdAt": "2026-11-04T15:30:00.000Z"
+  }
+]

@@ -1,0 +1,253 @@
+@import "tailwindcss";
+
+@theme {
+  /* কাস্টম কালার */
+  --color-primary: #02B290;
+  --color-secondary: #353535;
+
+  /* ফন্ট ফ্যামিলি */
+  --font-poppins: 'Poppins', sans-serif;
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-inter: 'Inter', sans-serif;
+  --font-roboto: 'Roboto', sans-serif;
+  --font-lato: 'Lato', sans-serif;
+  --font-playfair: 'Playfair Display', serif;
+  --font-montserrat: 'Montserrat', sans-serif;
+
+
+  /* থিম কালার বা ভেরিয়েবল */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+}
+body {
+  font-family: var(--font-roboto);
+  scroll-behavior: smooth;
+}
+
+.container {
+  width: 96%;
+  margin: auto;
+}
+
+
+.swiper-button-next{
+  right: -5px !important;
+  border-top-left-radius: 40px;
+  border-bottom-left-radius: 40px;
+}
+.swiper-button-prev{
+  left: -5px !important;
+  border-top-right-radius: 40px;
+  border-bottom-right-radius: 40px;
+}
+.swiper-button-next,
+.swiper-button-prev {
+  /* background-color: #b8b8b81c; */
+  background-color: #dadada8a;
+  backdrop-filter: blur(4px);
+  width: 42px !important;
+  height: 40px !important;
+  /* border-radius: 50%; */
+  transition: all 0.3s ease;
+  padding: 2px !important;
+  font-size: 8px;
+  border: 2px solid #5f5f5fb6;
+  /* border: 2px solid #02B290; */
+}
+.swiper-button-next::after,
+.swiper-button-prev::after {
+  font-size: 16px !important;
+  font-weight: bold;
+  /* color: #e0e0e052 !important; */
+  color: #e0e0e01e !important;
+}
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+  background-color: #e9e9e957;
+  transform: scale(1.05);
+  transition: all 0.4s ease-in-out;
+}
+.swiper-navigation-icon{
+  /* color: #0065fd !important; */
+  /* color: #02B290 !important; */
+  color: #5f5f5fc5 !important;
+  padding: 5px !important;
+  font-weight: bold !important;
+}
+
+.swiper-pagination-bullet-active {
+    /* background: #00e2b5 !important; */
+    background: #02B290 !important;
+    border: 1px solid #70ff38 !important;
+}
+
+
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(0, -8px, 0) rotate(4deg);
+  }
+}
+
+@keyframes floatReverse {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(0, 8px, 0) rotate(-4deg);
+  }
+}
+
+@layer utilities {
+  .animate-float-slow {
+    animation: floatSlow 3.8s ease-in-out infinite;
+    will-change: transform;
+  }
+
+  .animate-float-reverse {
+    animation: floatReverse 4.4s ease-in-out infinite;
+    will-change: transform;
+  }
+}
+
+
+
+
+
+
+/* ১. উপরে-নিচে (Vertical) হালকা নড়াচড়া */
+@keyframes floatVertical {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(0, -8px, 0) rotate(3deg);
+  }
+}
+
+/* ২. ডানে-বামে (Horizontal) হালকা নড়াচড়া */
+@keyframes floatHorizontal {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(8px, 0, 0) rotate(-3deg);
+  }
+}
+
+/* ৩. ডায়াগোনাল / সফট টিল্ট (ঐচ্ছিক ৩য় ইমেজের জন্য) */
+@keyframes floatTilt {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(5px, -5px, 0) rotate(5deg);
+  }
+}
+
+@layer utilities {
+  .animate-float-vertical {
+    animation: floatVertical 3.8s ease-in-out infinite;
+    will-change: transform;
+  }
+
+  .animate-float-horizontal {
+    animation: floatHorizontal 4.2s ease-in-out infinite;
+    will-change: transform;
+  }
+
+  .animate-float-tilt {
+    animation: floatTilt 4.6s ease-in-out infinite;
+    will-change: transform;
+  }
+}
+
+
+
+
+
+
+
+/* Custom Slow Float & Sway Animations */
+@keyframes slowFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes slowPulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.85;
+    transform: scale(1.06);
+  }
+}
+
+/* reusable animation classes */
+.animate-slow-float-2 {
+  animation: slowFloat 3.5s ease-in-out infinite;
+}
+
+.animate-slow-pulse-2 {
+  animation: slowPulse 4s ease-in-out infinite;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 
+.swiper-button-next,
+.swiper-button-prev {
+  background-color: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(6px);
+  width: 41px !important;
+  height: 40px !important;
+  border-radius: 50%;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  padding: 2px !important;
+  border: 1.5px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+.swiper-button-next::after,
+.swiper-button-prev::after {
+  font-size: 15px !important;
+  font-weight: 700;
+  color: #334155 !important;
+  transition: color 0.2s ease;
+}
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+  background-color: #02B290 !important;
+  border-color: #02B290 !important;
+  transform: scale(1.08);
+  box-shadow: 0 6px 16px rgba(2, 178, 144, 0.25);
+}
+.swiper-button-next:hover::after,
+.swiper-button-prev:hover::after {
+  color: #ffffff !important;
+}
+.swiper-navigation-icon {
+  color: #02B290 !important;
+  padding: 4px !important;
+  font-weight: 700 !important;
+} */
