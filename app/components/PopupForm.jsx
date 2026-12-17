@@ -948,7 +948,34 @@ export default function PopupForm({
     if (error) setError("");
   };
 
-  const handleSubmit = (e) => {
+  // const handleSubmit = (e) => {
+  //   e.preventDefault();
+  //   if (!canSubmit) {
+  //     setError(validationState.message || "Please complete all required fields.");
+  //     return;
+  //   }
+
+  //   const formattedPhone = `${currentDial} ${formData.phone.trim()}`;
+
+  //   onSave?.({
+  //     id: initialAddress?.id || `addr-${Date.now()}`,
+  //     label: formData.label.trim(),
+  //     fullName: formData.fullName.trim(),
+  //     addressLine1: formData.addressLine1.trim(),
+  //     addressLine2: formData.addressLine2.trim(),
+  //     city: formData.city.trim(),
+  //     state: formData.state.trim(),
+  //     pincode: formData.pincode.trim(),
+  //     country: formData.country.trim(),
+  //     countryIso: formData.countryIso,
+  //     countryCode: currentDial,
+  //     phone: formattedPhone,
+  //     deliveryNote: formData.deliveryNote.trim(),
+  //     isDefault: Boolean(formData.isDefault),
+  //   });
+  // };
+
+    const handleSubmit = (e) => {
     e.preventDefault();
     if (!canSubmit) {
       setError(validationState.message || "Please complete all required fields.");
@@ -958,7 +985,7 @@ export default function PopupForm({
     const formattedPhone = `${currentDial} ${formData.phone.trim()}`;
 
     onSave?.({
-      id: initialAddress?.id || `addr-${Date.now()}`,
+      ...(initialAddress?.id ? { id: initialAddress.id } : {}),
       label: formData.label.trim(),
       fullName: formData.fullName.trim(),
       addressLine1: formData.addressLine1.trim(),
@@ -974,7 +1001,7 @@ export default function PopupForm({
       isDefault: Boolean(formData.isDefault),
     });
   };
-
+  
   return (
     <div
       role="dialog"
